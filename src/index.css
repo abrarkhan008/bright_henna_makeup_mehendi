@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #0b0807;
+    color: #faf5ee;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #0b0807;
+  }
+
+  /* Custom luxury scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0b0807;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #7d631c, #d4af37, #7d631c);
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #f4dca0;
+  }
+}
+
+@layer utilities {
+  .text-gold-foil {
+    background: linear-gradient(135deg, #b88e28 0%, #f7e3a8 40%, #d4af37 68%, #916e1b 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .text-gold-shimmer {
+    background: linear-gradient(
+      90deg,
+      #b88e28 0%,
+      #f8e6b4 30%,
+      #d4af37 50%,
+      #f8e6b4 70%,
+      #b88e28 100%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shimmer 6s linear infinite;
+  }
+
+  .border-gold-hairline {
+    border-color: rgba(212, 175, 55, 0.24);
+  }
+
+  .glass-luxury {
+    background: linear-gradient(145deg, rgba(28, 21, 17, 0.78), rgba(14, 10, 8, 0.88));
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+  }
+
+  .glass-gold {
+    background: linear-gradient(145deg, rgba(212, 175, 55, 0.14), rgba(20, 14, 10, 0.72));
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+  }
+
+  .grain-overlay {
+    background-image: radial-gradient(rgba(212, 175, 55, 0.04) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+
+  .perspective-1200 {
+    perspective: 1200px;
+  }
+
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  @keyframes kenburns {
+    0% {
+      transform: scale(1) translate3d(0, 0, 0);
+    }
+    50% {
+      transform: scale(1.1) translate3d(-1.5%, -1%, 0);
+    }
+    100% {
+      transform: scale(1) translate3d(0, 0, 0);
+    }
+  }
+
+  .animate-kenburns {
+    animation: kenburns 16s ease-in-out infinite;
+  }
+
+  .logo-blend {
+    mix-blend-mode: lighten;
+    filter: contrast(1.08) brightness(1.04);
+  }
+}

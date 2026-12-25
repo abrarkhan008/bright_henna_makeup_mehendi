@@ -1,0 +1,20 @@
+export const BRAND = {
+  name: 'Bright Henna',
+  fullName: 'Bright Henna & Makeup Studio',
+  tagline: 'Kolar Mehandi & Makeup Artist',
+  badge: 'Certified Artist • Professional Workshops',
+  phoneDisplay: '+91 93539 49737',
+  phoneRaw: '9353949737',
+  whatsappNumber: '919353949737',
+  instagramHandle: 'bright_henna_mkup_kolar_artist',
+  instagramUrl: 'https://www.instagram.com/bright_henna_mkup_kolar_artist/',
+  locations: 'Kolar & Bangalore',
+  serviceAreas: ['Kolar', 'Bangalore', 'KGF', 'Malur', 'Mulbagal', 'Chikkaballapur', 'Destination Weddings'],
+  upiId: '9353949737@ybl', // Easily update with your preferred UPI ID
+  currency: '₹',
+  freeShippingThreshold: 799,
+  standardShippingFee: 60,
+  logoUrl: '/images/logo-gold.png',
+  originalLogoFallback: '/images/logo-gold.png',
+  heroImage: '/images/hero-bridal.png',
+} as const;
